@@ -1,0 +1,23 @@
+{
+  "name": "@formbuild/mcp-server",
+  "version": "1.0.0",
+  "description": "Formbuild MCP Server for AI coding assistants",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "formbuild-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.5.0",
+    "axios": "^1.7.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  }
+}
